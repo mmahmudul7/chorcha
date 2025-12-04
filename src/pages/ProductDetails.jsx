@@ -2,11 +2,13 @@ import {useParams, useNavigate} from "react-router-dom";
 import useSWR from "swr";
 import {fetcher} from "../hooks/useFetcher";
 import {useState} from "react";
+import {useCart} from "../context/CartContext";
 
 export default function ProductDetails() {
   const {id} = useParams();
   const navigate = useNavigate();
   const {data} = useSWR("/api/products", fetcher);
+  const {updateCart} = useCart();
 
   const [quantity, setQuantity] = useState(1);
   const [activeTab, setActiveTab] = useState("specs");
@@ -19,11 +21,13 @@ export default function ProductDetails() {
     let cart = JSON.parse(localStorage.getItem("cart") || "[]");
     cart.push({...product, quantity});
     localStorage.setItem("cart", JSON.stringify(cart));
+    updateCart();
     alert("Added to cart!");
   };
 
   const buyNow = () => {
     localStorage.setItem("cart", JSON.stringify([{...product, quantity}]));
+    updateCart();
     navigate("/checkout");
   };
 
