@@ -1,0 +1,65 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Chorcha Premium Hoodie",
+      "price": 1499,
+      "image": "https://images.unsplash.com/photo-1603808033192-082d6919d1ab?q=80&w=600",
+      "category": "Hoodie",
+      "description": "Soft cotton premium hoodie with Chorcha branding. Perfect for winter coding sessions.",
+      "sizes": ["M", "L", "XL"],
+      "stock": 12,
+      "variant": ["USA", "SG/UAE", "China", "India"]
+    },
+    {
+      "id": 2,
+      "name": "Chorcha Black T-Shirt",
+      "price": 699,
+      "image": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?q=80&w=600",
+      "category": "T-Shirt",
+      "description": "Lightweight black t-shirt with Chorcha logo. Perfect for daily wear.",
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 25
+    },
+    {
+      "id": 3,
+      "name": "Chorcha White T-Shirt",
+      "price": 699,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600",
+      "category": "T-Shirt",
+      "description": "Clean white t-shirt featuring premium Chorcha print.",
+      "sizes": ["M", "L", "XL"],
+      "stock": 18
+    },
+    {
+      "id": 4,
+      "name": "Chorcha Coding Mug",
+      "price": 399,
+      "image": "https://images.unsplash.com/photo-1503602642458-232111445657?q=80&w=600",
+      "category": "Mug",
+      "description": "Ceramic mug with Chorcha logo — best companion for long coding nights.",
+      "sizes": ["One Size"],
+      "stock": 30
+    },
+    {
+      "id": 5,
+      "name": "Chorcha Branded Cap",
+      "price": 499,
+      "image": "https://images.unsplash.com/photo-1534216806825-c6ae293c9c86?q=80&w=600",
+      "category": "Cap",
+      "description": "Adjustable premium baseball cap with Chorcha embroidery.",
+      "sizes": ["One Size"],
+      "stock": 20
+    },
+    {
+      "id": 6,
+      "name": "Chorcha Backpack",
+      "price": 1299,
+      "image": "https://images.unsplash.com/photo-1514473776127-61e2dc1cc225?q=80&w=600",
+      "category": "Accessories",
+      "description": "Stylish and durable backpack for students and developers.",
+      "sizes": ["One Size"],
+      "stock": 10
+    }
+  ]
+}
